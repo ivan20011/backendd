@@ -1,0 +1,12 @@
+{
+  "name": "neyasno-backend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.mjs",
+    "examples": "node scripts/make-examples.mjs",
+    "test": "node tests/service.test.mjs && node tests/e2e.mjs"
+  }
+}

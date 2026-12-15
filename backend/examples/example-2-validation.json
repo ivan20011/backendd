@@ -1,0 +1,11 @@
+{
+  "http_status": 422,
+  "error": "VALIDATION",
+  "errors": [
+    {
+      "field": "income",
+      "code": "NON_POSITIVE",
+      "message": "Доход не может быть равен нулю"
+    }
+  ]
+}
